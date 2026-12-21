@@ -1,143 +1,202 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<!doctype html>
+<html lang="en">
+<head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Xian Wu</title>
-  <link href="./templates/css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Xian Wu, Research Scientist at Meta AI. Research on agentic RL, LLM post-training, agent safety and security.">
+  <link rel="stylesheet" href="./templates/css">
   <link rel="stylesheet" href="./templates/normalize.css">
   <link rel="stylesheet" href="./templates/skeleton.css">
   <link rel="stylesheet" href="./templates/rzz.css">
   <style>
-  #me { border : 0 solid black; border-radius : 10px; }
-  del {text-decoration: line-through;}
+    @layer fallback {
+      body { margin: 0; color: #242424; font: 16px/1.6 Arial, sans-serif; }
+      .container { width: 88%; max-width: 920px; margin: auto; }
+    }
+    .homepage { padding-block: clamp(28px, 5vw, 64px); }
+    .homepage a { color: #8b3a3a; text-underline-offset: 3px; }
+    .homepage a:hover, .homepage a:focus-visible { text-decoration: underline; }
+    .homepage a:focus-visible { outline: 2px solid #8b3a3a; outline-offset: 3px; }
+    .profile { display: flex; align-items: center; gap: clamp(30px, 7vw, 96px); margin-bottom: 26px; }
+    #me { display: block; width: 160px; height: 210px; object-fit: cover; border-radius: 10px; }
+    .profile h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; letter-spacing: normal; }
+    .profile p, .homepage .bio, #research-interests p { margin: 0; }
+    .profile address { font-style: normal; overflow-wrap: anywhere; margin-top: 8px; }
+    .profile nav { margin-top: 4px; font-weight: 600; }
+    .homepage h2, .homepage h3, .homepage h4 { font-weight: 700; letter-spacing: normal; }
+    .homepage h2 { font-size: 24px; line-height: 1.3; margin: 34px 0 10px; }
+    .homepage h3 { font-size: 20px; line-height: 1.35; margin: 26px 0 14px; }
+    #research-interests h2 { font-size: 20px; margin: 20px 0 6px; }
+    .key { color: #535353; font-size: 14px; margin: 0; }
+    .key span { display: inline-block; margin-right: 16px; }
+    .homepage sup { font-size: .78em; line-height: 0; position: static; vertical-align: super; }
+    .paper { margin-bottom: 20px; break-inside: avoid; }
+    .paper h4 { font-size: 16px; line-height: 1.4; margin: 0 0 3px; }
+    .paper h4 a { color: inherit; text-decoration: none; }
+    .paper h4 a:hover, .paper h4 a:focus-visible { color: #8b3a3a; }
+    .paper p { font-size: 14px; line-height: 1.55; margin: 0; }
+    .paper u { text-underline-offset: 2px; }
+    .venue { font-style: italic; }
+    .paper .highlight, .paper .highlight a { color: #a12222; font-weight: 600; }
+    .service p { margin: 0 0 6px; }
+    .service ul { padding-left: 1.2em; list-style: disc outside; margin: 0; }
+    .service li { margin: 0 0 3px; font-size: 14px; }
+    @media (max-width: 580px) {
+      .homepage.container { width: 90%; padding-inline: 0; }
+      .profile { flex-direction: column; gap: 14px; text-align: center; }
+      #me { width: 120px; height: 158px; }
+      .profile h1 { font-size: 26px; }
+      .homepage h2 { font-size: 22px; }
+      .homepage h3 { font-size: 18px; }
+    }
   </style>
-  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script> 
 </head>
-
 <body>
-  <div class="container"><div class="row"><div class="column" style="margin-top: 5%">
-        <table><tr>
-        <td width="36%">
-            <div class="two" id = 'ccc_image'><img src='./pic/xian wu.jpeg' width=160px height=210px id = 'me'></div>
-        </td>
-        <td width="64%">
-            <h5 style="margin-bottom:0">Xian Wu </h5>
-            <h6 style="margin-bottom:0"><b>Research Scientist<b></h6>
-            <h6 style="margin-bottom:0.5"><b>Meta AI<b></h6>
-            <h6 style="margin-bottom:0">Email: sysuwuxian [at] gmail [dot] com </h6>
-            <h6><strong>
-                <a href="http://github.com/nuwuxian" style="color: #8B3A3A;">GitHub</a> /
-                <a href="https://scholar.google.com/citations?user=ptWUm0EAAAAJ&hl=en" style="color: #8B3A3A;">Google Scholar</a>
-            </strong></h6>
-        </td>
-        </tr></table>
+  <main class="container homepage">
+    <header class="profile">
+      <img id="me" src="./pic/xian%20wu.jpeg" alt="Xian Wu" width="160" height="210"
+           onerror="if (this.src !== 'https://nuwuxian.github.io/pic/xian%20wu.jpeg') { this.src = 'https://nuwuxian.github.io/pic/xian%20wu.jpeg'; } else { this.style.display = 'none'; }">
+      <div>
+        <h1>Xian Wu</h1>
+        <p><strong>Research Scientist<br>Meta AI</strong></p>
+        <address>sysuwuxian [at] gmail [dot] com</address>
+        <nav aria-label="Academic profiles">
+          <a href="https://github.com/nuwuxian">GitHub</a> /
+          <a href="https://scholar.google.com/citations?user=ptWUm0EAAAAJ&amp;hl=en">Google Scholar</a>
+        </nav>
+      </div>
+    </header>
 
-        <p>
-            I am currently a ML researcher at <b>Meta AI</b>. I earned my Ph.D. in Computer Science from Northwestern University, where I was advised by <a href="http://xinyuxing.org/" target="_blank" style="color: #8B3A3A;"><b>Dr. Xinyu Xing</b></a>. 
-            <br><br>
-            <b>Research Interests:</b> LLM Post-training and AI Security.
-        </p> 
+    <p class="bio">I am a research scientist at <strong>Meta AI</strong>. I earned my Ph.D. in Computer Science from Northwestern University, where I was advised by <a href="http://xinyuxing.org/"><strong>Dr. Xinyu Xing</strong></a>.</p>
 
-        <h5><strong>Selected Publications</strong></h5>
-        <table width="100%" align="center" border="0" cellspacing="5" cellpadding="20">
+    <section id="research-interests">
+      <h2>Research Interests</h2>
+      <p>My research focuses on <strong>agentic RL, LLM post-training, agent safety and security</strong>. My earlier work studied the interpretability and trustworthiness of DRL, as well as the design of DNNs and LLMs for security applications (OODs, noise learning).</p>
+    </section>
 
-            <h5 style="margin-top: 25px; font-size: 20px;"><strong>LLM Post-Training</strong></h5>
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <p class="key"><span><sup>*</sup> Equal contribution</span><span><sup>†</sup> Corresponding author</span></p>
 
-            <papertitle><b>Building Coding Agents via Entropy-Enhanced Multi-Turn Preference Optimization</b></papertitle>
-            <br><font size="2.5">Jiahao Yu, Zelei Cheng, Xinyu Xing, <u>Xian Wu†</u>, <em>(† indicates corresponding author)</em></font>
-            <br><font size="2.5"><em>The 15th International Conference on Learning Representations <b>(ICLR)</b>, 2027.</em></font>
-            <br><font size="2.5" color="red"><strong>(Featured in <a href="https://mp.weixin.qq.com/s/4wmqwyMJyfIfpZV8YvN70A" style="color:red">MIT Technology Review China</a>)</strong></font>
-            <br><br>
-            
-            <papertitle><b>rePIRL: Learn PRM with Inverse RL for LLM Reasoning</b></papertitle>
-            <br><font size="2.5"><u>Xian Wu</u>, Kaijie Zhu, Ying Zhang, Lun Wang, Wenbo Guo</font>
-             <br><font size="2.5"><em>The 43st International Conference on Machine Learning <strong>(ICML)</strong>, Seoul, July 2026</em></font>
-            <br><br>
+      <section id="llm-post-training">
+        <h3>LLM Post-Training</h3>
 
-            <papertitle><b>GPO: Learning from Critical Steps to Improve LLM Reasoning</b></papertitle>
-            <br><font size="2.5">Jiahao Yu, Zelei Cheng, <u>Xian Wu†</u>, Xinyu Xing <em>(† indicates corresponding author)</em></font>
-            <br><font size="2.5"><em>The 38th Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025</em></font>
-            
-            <br><h5 style="margin-top: 25px; font-size: 20px;"><strong>DRL Interpretability and Robustness</strong></h5>
+        <article class="paper" id="entropo">
+          <h4><a href="https://arxiv.org/abs/2509.12434" title="Earlier preprint on arXiv">Improving Test-Time Scaling for Software Engineering Agents via Multi-Turn Entropy-Regularized Preference Optimization</a></h4>
+          <p class="authors">Jiahao Yu, Zelei Cheng, Xinyu Xing, <u>Xian Wu</u><sup>†</sup></p>
+          <p class="venue">The 15th International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.</p>
+          <p class="results">Ranked <strong>1st</strong> on <a href="https://hubertyoo.github.io/assets/img/swe-lite.png">SWE-bench Lite</a> and <strong>5th</strong> on <a href="https://hubertyoo.github.io/assets/img/swe-verify.png">SWE-bench Verified</a> among open-weight models.</p>
+          <p class="highlight">Featured in <a href="https://mp.weixin.qq.com/s/4wmqwyMJyfIfpZV8YvN70A">MIT Technology Review China</a></p>
+        </article>
 
-            <papertitle><b>RICE: Breaking Through the Training Bottlenecks of Reinforcement Learning with Explanation</b></papertitle>
-            <br><font size="2.5"><u>Xian Wu*</u>, Zelei Cheng*, Jiahao Yu, Sabrina Yang, Gang Wang, Xinyu Xing <br>(* indicates equal contribution)</font>
-            <br><font size="2.5"><em>The 41st International Conference on Machine Learning <strong>(ICML)</strong>, Vienna, July 2024</em></font>
-            <br><font size="2.5" color="red"><strong>(Spotlight Presentation, top 3.5%; selected for <a href="https://openai.com/index/paperbench/" style="color:red">OpenAI’s PaperBench</a>)</strong></font>
-            <br><br>
+        <article class="paper" id="repirl">
+          <h4><a href="https://proceedings.mlr.press/v306/wu26cl.html">rePIRL: Learn PRM with Inverse RL for LLM Reasoning</a></h4>
+          <p class="authors"><u>Xian Wu</u>, Kaijie Zhu, Ying Zhang, Lun Wang, Wenbo Guo</p>
+          <p class="venue">The 43rd International Conference on Machine Learning <strong>(ICML)</strong>, Seoul, July 2026.</p>
+        </article>
 
-            <papertitle><b>StateMask: Explainable Deep Reinforcement Learning through State Mask</b></papertitle>
-            <br><font size="2.5"><u>Xian Wu*</u>, Zelei Cheng*, Jiahao Yu, Wenbo Guo, Xinyu Xing <br>(* indicates equal contribution)</font>
-            <br><font size="2.5"><em>The 36th Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, New Orleans, December 2023</em></font>
-            <br><br>
+        <article class="paper" id="gpo">
+          <h4><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/01cdd2dd02d9d2db9349bd3c019a88da-Abstract-Conference.html">GPO: Learning from Critical Steps to Improve LLM Reasoning</a></h4>
+          <p class="authors">Jiahao Yu, Zelei Cheng, <u>Xian Wu</u><sup>†</sup>, Xinyu Xing<sup>†</sup></p>
+          <p class="venue">The 39th Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025.</p>
+        </article>
+      </section>
 
-            <papertitle><b>PATROL: Provable Defense against Adversarial Policy in Two-player Games</b></papertitle>
-            <br><font size="2.5">Wenbo Guo*, <u>Xian Wu*</u>, Lun Wang, Dawn Song, Xinyu Xing <br>(* indicates equal contribution)</font>
-            <br><font size="2.5"><em>The 32nd USENIX Security Symposium <strong>(USENIX Security)</strong>, Anaheim, CA, August 2023</em></font>
-            <br><br>
+      <section id="drl">
+        <h3>DRL Interpretability and Robustness</h3>
 
-            <papertitle><b>EDGE: Explaining Deep Reinforcement Learning Policies</b></papertitle>
-            <br><font size="2.5">Wenbo Guo, <u>Xian Wu</u>, Usmann Khan, Xinyu Xing</font>
-            <br><font size="2.5"><em>The 35th Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, Virtual Conference, December 2021</em></font>
-            <br><br>
+        <article class="paper" id="rice">
+          <h4><a href="https://proceedings.mlr.press/v235/cheng24j.html">RICE: Breaking Through the Training Bottlenecks of Reinforcement Learning with Explanation</a></h4>
+          <p class="authors">Zelei Cheng<sup>*</sup>, <u>Xian Wu</u><sup>*</sup>, Jiahao Yu, Sabrina Yang, Gang Wang, Xinyu Xing</p>
+          <p class="venue">The 41st International Conference on Machine Learning <strong>(ICML)</strong>, Vienna, July 2024.</p>
+          <p class="highlight">Spotlight presentation (top 3.5%) · Selected for <a href="https://openai.com/index/paperbench/">OpenAI’s PaperBench</a></p>
+        </article>
 
-            <papertitle><b>BACKDOORL: Backdoor Attack against Competitive Reinforcement Learning</b></papertitle>
-            <br><font size="2.5">Lun Wang, Zaynah Javed, <u>Xian Wu</u>, Wenbo Guo, Xinyu Xing, Dawn Song</font>
-            <br><font size="2.5"><em>The 30th International Joint Conference on Artificial Intelligence <strong>(IJCAI)</strong>, 2021</em></font>
-            <br><br>
+        <article class="paper" id="statemask">
+          <h4><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/c4bf73386022473a652a18941e9ea6f8-Abstract-Conference.html">StateMask: Explaining Deep Reinforcement Learning through State Mask</a></h4>
+          <p class="authors">Zelei Cheng<sup>*</sup>, <u>Xian Wu</u><sup>*</sup>, Jiahao Yu<sup>*</sup>, Wenhai Sun, Wenbo Guo, Xinyu Xing</p>
+          <p class="venue">The 37th Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, New Orleans, December 2023.</p>
+        </article>
 
-            <papertitle><b>Adversarial Policy Learning in Two-player Competitive Games</b></papertitle>
-            <br><font size="2.5">Wenbo Guo, <u>Xian Wu</u>, Sui Huang, Xinyu Xing</font>
-            <br><font size="2.5"><em>Proceedings of The 38th International Conference on Machine Learning <strong>(ICML)</strong>, 2021</em></font>
-            <br><br>
+        <article class="paper" id="patrol">
+          <h4><a href="https://www.usenix.org/conference/usenixsecurity23/presentation/guo-wenbo">PATROL: Provable Defense against Adversarial Policy in Two-player Games</a></h4>
+          <p class="authors">Wenbo Guo<sup>*</sup>, <u>Xian Wu</u><sup>*</sup>, Lun Wang, Xinyu Xing, Dawn Song</p>
+          <p class="venue">The 32nd USENIX Security Symposium <strong>(USENIX Security)</strong>, Anaheim, CA, August 2023.</p>
+        </article>
 
-            <papertitle><b>Adversarial Policy Training against Deep Reinforcement Learning</b></papertitle>
-            <br><font size="2.5"><u>Xian Wu*</u>, Wenbo Guo*, Hua Wei*, Xinyu Xing <br>(* indicates equal contribution)</font>
-            <br><font size="2.5"><em>Proceedings of The 30th USENIX Security Symposium <strong>(USENIX Security)</strong>, 2021</em></font>
-            <br><br>
+        <article class="paper" id="edge">
+          <h4><a href="https://papers.neurips.cc/paper_files/paper/2021/hash/65c89f5a9501a04c073b354f03791b1f-Abstract.html">EDGE: Explaining Deep Reinforcement Learning Policies</a></h4>
+          <p class="authors">Wenbo Guo, <u>Xian Wu</u><sup>*</sup>, Usmann Khan<sup>*</sup>, Xinyu Xing</p>
+          <p class="venue">The 35th Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, virtual, December 2021.</p>
+        </article>
 
-            <papertitle><b>Ruling StarCraft Game Spitefully -- Exploiting the Blind Spot of AI-Powered Game Bots</b></papertitle>
-            <br><font size="2.5">Wenbo Guo, <u>Xian Wu</u>, Xinyu Xing, Jimmy Su</font>
-            <br><font size="2.5"><em>Proceedings of The 23rd BlackHat USA <strong>(BlackHat USA)</strong>, 2020</em></font>
-        
-            <br><h5 style="margin-top: 25px; font-size: 20px;"><strong>LLM Security and DNN/LLM for Security</strong></h5>
+        <article class="paper" id="backdoorl">
+          <h4><a href="https://ijcai.org/proceedings/2021/509">BACKDOORL: Backdoor Attack against Competitive Reinforcement Learning</a></h4>
+          <p class="authors">Lun Wang, Zaynah Javed, <u>Xian Wu</u>, Wenbo Guo, Xinyu Xing, Dawn Song</p>
+          <p class="venue">The 30th International Joint Conference on Artificial Intelligence <strong>(IJCAI)</strong>, 2021.</p>
+        </article>
 
-            <papertitle><b>ReLeak: RL-based Red-teaming for LLM Privacy Leakage</b></papertitle>
-            <br><font size="2.5">Yuzhou Nie, Zhun Wang, Ye Yu, <u>Xian Wu</u>, Xuandong Zhao, Nathaniel D. Bastian, Wenbo Guo, Dawn Song</font>
-            <br><font size="2.5"><em>Second Conference on Language Modeling <strong>(COLM)</strong>, 2025</em></font>
-            <br><br>
+        <article class="paper" id="adversarial-policy-learning">
+          <h4><a href="https://proceedings.mlr.press/v139/guo21b.html">Adversarial Policy Learning in Two-player Competitive Games</a></h4>
+          <p class="authors">Wenbo Guo, <u>Xian Wu</u>, Sui Huang, Xinyu Xing</p>
+          <p class="venue">The 38th International Conference on Machine Learning <strong>(ICML)</strong>, 2021.</p>
+        </article>
 
-            <papertitle><b>Soft-Label Integration for Robust Toxicity Classification</b></papertitle>
-            <br><font size="2.5">Zelei Cheng, <u>Xian Wu</u>, Jiahao Yu, Xin-Qiang Cai, Shuo Han, Xinyu Xing</font>
-            <br><font size="2.5"><em>The 37th Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, Vancouver, December 2024</em></font>
-            <br><br>
+        <article class="paper" id="adversarial-policy-training">
+          <h4><a href="https://www.usenix.org/conference/usenixsecurity21/presentation/wu-xian">Adversarial Policy Training against Deep Reinforcement Learning</a></h4>
+          <p class="authors"><u>Xian Wu</u><sup>*</sup>, Wenbo Guo<sup>*</sup>, Hua Wei<sup>*</sup>, Xinyu Xing</p>
+          <p class="venue">The 30th USENIX Security Symposium <strong>(USENIX Security)</strong>, 2021.</p>
+        </article>
 
-            <papertitle><b>BlockScan: Detecting Anomalies in Blockchain Transactions</b></papertitle>
-            <br><font size="2.5"><u>Xian Wu*</u>, Jiahao Yu*, Hao Liu, Wenbo Guo, Xinyu Xing <em>(* indicates equal contribution)</em></font>
-            <br><font size="2.5"><em>The 38th Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025</em></font>
-            <br><br>
+        <article class="paper" id="starcraft">
+          <h4><a href="https://i.blackhat.com/USA-20/Wednesday/us-20-Guo-Ruling-StarCraft-Game-Spitefully-Exploiting-The-Blind-Spot-Of-AI-Powered-Game-Bots.pdf">Ruling StarCraft Game Spitefully – Exploiting the Blind Spot of AI-Powered Game Bots</a></h4>
+          <p class="authors">Xinyu Xing, Wenbo Guo, <u>Xian Wu</u>, Jimmy Su</p>
+          <p class="venue">The 23rd <strong>Black Hat USA</strong>, 2020.</p>
+        </article>
+      </section>
 
-            <papertitle><b>From Grim Reality to Practical Solution: Malware Classification in Real-World Noise</b></papertitle>
-            <br><font size="2.5"><u>Xian Wu</u>, Wenbo Guo, Jia Yan, Baris Coskun, Xinyu Xing</font>
-            <br><font size="2.5"><em>The 44th IEEE Symposium on Security and Privacy <strong>(S&P)</strong>, San Francisco, CA, May 2023</em></font>
-            
-        </table>
+      <section id="security">
+        <h3>LLM Security and DNNs/LLMs for Security</h3>
 
-        <h5><strong>Professional Servies</strong></h5>
-       <ul>
-       <font size=2.5>
-       <li><b>Program Committee Member</b>:</li>
-       <ul>
-        <li>NeurIPS'24,NeurIPS'25,NeurIPS'26</li>
-        <li>ICML 2025,ICML 2026,ICML 2027</li>
-        <li>ICLR 2025,ICLR 2026,ICLR 2027</li>
-        <li>AISTATS 2025,AISTATS 2026</li>
+        <article class="paper" id="leakagent">
+          <h4><a href="https://proceedings.colm.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html">LeakAgent: RL-based Red-teaming Agent for LLM Privacy Leakage</a></h4>
+          <p class="authors">Yuzhou Nie, Zhun Wang, Ye Yu, <u>Xian Wu</u>, Xuandong Zhao, Nathaniel D. Bastian, Wenbo Guo, Dawn Song</p>
+          <p class="venue">The 2nd Conference on Language Modeling <strong>(COLM)</strong>, 2025.</p>
+        </article>
+
+        <article class="paper" id="soft-label">
+          <h4><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/ac4c13a5c6ec1bba68c9ce1d908321d2-Abstract-Conference.html">Soft-Label Integration for Robust Toxicity Classification</a></h4>
+          <p class="authors">Zelei Cheng, <u>Xian Wu</u>, Jiahao Yu, Shuo Han, Xin-Qiang Cai, Xinyu Xing</p>
+          <p class="venue">The 38th Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, Vancouver, December 2024.</p>
+        </article>
+
+        <article class="paper" id="blockscan">
+          <h4><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/9077569cab46b459225224fa4ab31f44-Abstract-Conference.html">BlockScan: Detecting Anomalies in Blockchain Transactions</a></h4>
+          <p class="authors">Jiahao Yu<sup>*</sup>, <u>Xian Wu</u><sup>*</sup>, Hao Liu<sup>†</sup>, Wenbo Guo, Xinyu Xing<sup>†</sup></p>
+          <p class="venue">The 39th Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025.</p>
+        </article>
+
+        <article class="paper" id="malware">
+          <h4><a href="https://ieeexplore.ieee.org/abstract/document/10179453">From Grim Reality to Practical Solution: Malware Classification in Real-World Noise</a></h4>
+          <p class="authors"><u>Xian Wu</u>, Wenbo Guo, Jia Yan, Baris Coskun, Xinyu Xing</p>
+          <p class="venue">The 44th IEEE Symposium on Security and Privacy <strong>(S&amp;P)</strong>, San Francisco, CA, May 2023.</p>
+        </article>
+      </section>
+    </section>
+
+    <section class="service" id="service">
+      <h2>Professional Service</h2>
+      <p><strong>Program Committee Member</strong></p>
+      <ul>
+        <li>NeurIPS 2024, 2025, 2026</li>
+        <li>ICML 2025, 2026, 2027</li>
+        <li>ICLR 2025, 2026, 2027</li>
+        <li>AISTATS 2025, 2026</li>
         <li>AAAI 2025</li>
         <li>USENIX Security 2027</li>
-       </font>      
-    </ul>
-</ul>
-
-<br>  
-
- </div></div></div>
-</body></html>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
